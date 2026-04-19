@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build
+client/dist/
+client/build/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploads
+uploads/
+
+# Temp files
+*.tmp
+
+# Custom
+DEPLOYMENT.md
+Hosting Links.txt
+Default_id_pass
+server/config/db.js
+client/src/config.js
+server/config/db.js.bak
+client/src/config.js.bak
